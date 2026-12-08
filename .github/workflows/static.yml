@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bloxd.pk.end - Zain's World</title>
+<style>
+body { background: #0a1a2a; color: white; font-family: Arial; text-align: center; margin: 0; }
+.header { background: #ff8800; padding: 30px; }
+.header h1 { font-size: 45px; margin: 0; }
+.header p { font-size: 18px; }
+.menu { background: #1a2a3a; padding: 15px; }
+.menu a { color: #ffcc00; margin: 15px; text-decoration: none; font-weight: bold; font-size: 18px; }
+.box { background: #1a2a3a; margin: 20px; padding: 20px; border-radius: 15px; border: 3px solid #ffcc00; }
+.btn { background: #22ff55; color: black; padding: 12px 25px; border-radius: 10px; text-decoration: none; font-weight: bold; display: inline-block; margin: 10px; }
+.btn-red { background: #ff2222; color: white; }
+.footer { background: #000; padding: 15px; margin-top: 30px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+<h1>🎮 Bloxd.pk.end</h1>
+<p>Zain's Skins | Texture Packs | Mobs</p>
+</div>
+
+<div class="menu">
+<a href="#skins">Skins</a>
+<a href="#packs">Texture Packs</a>
+<a href="#css">CSS</a>
+<a href="#mobs">Mobs</a>
+</div>
+
+<div class="box" id="skins">
+<h2>👦 Zain Skin - No Name</h2>
+<p>Orange Baal | Green Eyes | Blue Hoodie | Green-Red Pants</p>
+<a class="btn" href="#">Download Zain Skin</a>
+</div>
+
+<div class="box" id="mobs">
+<h2>👹 Tiki Terror Mob</h2>
+<p>Brown + Green Moss | White Teeth | Pink Lines</p>
+<a class="btn btn-red" href="#">Download Tiki Terror</a>
+</div>
+
+<div class="box" id="packs">
+<h2>🎄 Christmas Texture Pack</h2>
+<p>ZainPack / textures / css / zain.css</p>
+<a class="btn" href="#">Download Pack</a>
+</div>
+
+<div class="box" id="css">
+<h2>✨ CSS - Selected Nice Colors</h2>
+<p>Yellow Selected | Orange Christmas | Green Social</p>
+<a class="btn" href="#">Download zain.css</a>
+</div>
+
+<div class="footer">
+<p>Made by Zain | Bloxd.pk.end © 2026</p>
+</div>
+
+</body>
+</html>
