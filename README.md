@@ -17,7 +17,7 @@ body { background: #f0f0f0; font-family: Arial; margin: 0; text-align: center; }
 <body>
 
 <div class="header">
-<h1>🏠 HAMNA HEIGHTS</h1>
+<h1>🏠 Hamna Heights</h1>
 <p>Your Own Home - New Karachi Town</p>
 </div>
 
